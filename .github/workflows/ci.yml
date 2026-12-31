@@ -1,0 +1,8 @@
+name: CI
+on:
+  pull_request:
+jobs:
+  ci:
+    permissions:
+      contents: read
+    uses: NoryaStudio/.github/.github/workflows/ci.yml@main
